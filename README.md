@@ -54,7 +54,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| **[GitHub AI Assistant]((https://github.com/Ankitadey02/Github-Automation))** | Natural-language driven Git workflows — automated repo creation, cloning, committing, and pushing with self-healing code validation before deployment. | Python, FastAPI, GitPython, LLM, SQLite |
+| **[GitHub AI Assistant](https://github.com/Ankitadey02/Github-Automation)** | Natural-language driven Git workflows — automated repo creation, cloning, committing, and pushing with self-healing code validation before deployment. | Python, FastAPI, GitPython, LLM, SQLite |
 | **[AI-Powered IT Helpdesk Assistant](https://github.com/Ankitadey02/IT_Helpdesk)** | A RAG chatbot for enterprise IT support with semantic document retrieval and contextual responses, cutting reliance on manual IT assistance. | Python, FastAPI, RAG, LLM Agents |
 | **AI Resume Analyzer & Candidate Ranking System** | Extracts skills and requirements from resumes and job descriptions, then semantically matches and ranks candidates. | Python, FastAPI, RAG, LLM Agents, Celery, Redis |
 | **[Object Detection Using Raspberry Pi](https://github.com/Ankitadey02/Object-detection-using-Raspberry-pi-)** | Real-time object detection system built with computer vision on Raspberry Pi hardware. | Python, Raspberry Pi, OpenCV |
