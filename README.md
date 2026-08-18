@@ -68,16 +68,7 @@
 - Wipro TalentNext Java Full Stack Certification
 - Salesforce Developer Virtual Internship
 
----
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ankitadey02&show_icons=true&theme=default" height="165" alt="Ankita's GitHub stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ankitadey02" height="165" alt="Ankita's GitHub streak"/>
-</p>
-
----
 
 ### 📫 Reach Me
 
