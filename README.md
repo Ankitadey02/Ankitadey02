@@ -1,10 +1,8 @@
 <h1 align="center">Hi, I'm Ankita Dey 👋</h1>
 <h3 align="center">Generative AI Engineer | Python Backend Developer</h3>
-
 <p align="center">
   Building RAG systems, AI agents, and LLM-powered automation tools.
 </p>
-
 <p align="center">
   <a href="https://linkedin.com/in/ankita-dey-998145276/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"></a>
   <a href="mailto:ankitadey1902@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"></a>
@@ -13,7 +11,6 @@
 ---
 
 ### 🚀 About Me
-
 - 🔭 Currently working as an **Apprentice Engineer at Mindteck India Ltd.**, building AI/ML solutions in Python
 - 🧠 Focused on **Generative AI** — RAG pipelines, LLM agents, and prompt engineering
 - 🛠️ Comfortable across the stack: **FastAPI** backends, **Celery/Redis** async pipelines, **Vector Databases**
@@ -56,22 +53,30 @@
 |---|---|---|
 | **[GitHub AI Assistant](https://github.com/Ankitadey02/Github-Automation)** | Natural-language driven Git workflows — automated repo creation, cloning, committing, and pushing with self-healing code validation before deployment. | Python, FastAPI, GitPython, LLM, SQLite |
 | **[AI-Powered IT Helpdesk Assistant](https://github.com/Ankitadey02/IT_Helpdesk)** | A RAG chatbot for enterprise IT support with semantic document retrieval and contextual responses, cutting reliance on manual IT assistance. | Python, FastAPI, RAG, LLM Agents |
-| **[AI Resume Analyzer & Candidate Ranking System](https://github.com/Ankitadey02/Resume_analyzer.git)** | Extracts skills and requirements from resumes and job descriptions, then semantically matches and ranks candidates. | Python, FastAPI, RAG, LLM Agents, Celery, Redis |
+| **[AI Resume Analyzer & Candidate Ranking System](https://github.com/Ankitadey02/Resume_analyzer)** | Extracts skills and requirements from resumes and job descriptions, then semantically matches and ranks candidates. | Python, FastAPI, RAG, LLM Agents, Celery, Redis |
 | **[Object Detection Using Raspberry Pi](https://github.com/Ankitadey02/Object-detection-using-Raspberry-pi-)** | Real-time object detection system built with computer vision on Raspberry Pi hardware. | Python, Raspberry Pi, OpenCV |
 
+---
 
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ankitadey02&show_icons=true&theme=tokyonight" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitadey02&layout=compact&theme=tokyonight" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Ankitadey02&theme=tokyonight" />
+</p>
 
 ---
 
 ### 📜 Certifications
-
 - Wipro TalentNext Java Full Stack Certification
 - Salesforce Developer Virtual Internship
 
-
+---
 
 ### 📫 Reach Me
-
 - 📧 ankitadey1902@gmail.com
 - 💼 [LinkedIn](https://linkedin.com/in/ankita-dey-998145276/)
 - 📍 Kalyani, West Bengal, India
