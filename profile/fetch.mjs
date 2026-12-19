@@ -4,7 +4,7 @@ const token = process.env.GITHUB_TOKEN;
 if (!token) { console.log('No GITHUB_TOKEN: skipping fetch.'); process.exit(0); }
 const q = `query($u:String!){user(login:$u){followers{totalCount} pullRequests{totalCount} issues{totalCount}
  contributionsCollection{totalCommitContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}
- repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){totalCount nodes{stargazerCount languages(first:10){edges{size node{name}}}}}}}}`;
+ repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){totalCount nodes{stargazerCount languages(first:10){edges{size node{name}}}}}}}`;
 const res = await fetch('https://api.github.com/graphql', { method: 'POST', headers: { Authorization: `bearer ${token}` }, body: JSON.stringify({ query: q, variables: { u: c.username } }) });
 const j = await res.json();
 if (!res.ok || j.errors) { console.error(j.errors ?? j); process.exit(1); }
