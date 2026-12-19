@@ -15,8 +15,8 @@ catch {
 }
 const font = await fs.readFile(require.resolve('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2'));
 const themes = {
-  light: { card: '#FBF3EC', line: '#EAD3CC', text: '#1E0B0C', sub: '#7A5E5A', s: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'] },
-  dark: { card: '#140A0B', line: '#2E1A1C', text: '#FBF3EC', sub: '#A98F8B', s: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'] } };
+  light: { card: '#F6F8FA', line: '#D0D7DE', text: '#1F2328', sub: '#656D76', s: ['#E6EBF1', '#CFDDEC', '#8FB0D3', '#4F6D8F', '#2B3A4D'] },
+  dark: { card: '#161B22', line: '#30363D', text: '#E6EDF3', sub: '#8B949E', s: ['#21262D', '#2B3A4D', '#4F6D8F', '#8FB3D9', '#D0E3F5'] } };
 const esc = s => String(s).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
 const rect = (x, y, w, fill, delay, h = w, cls = 'p') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(w, h) / 5}" fill="${fill}"${delay == null ? '' : ` class="${cls}" style="animation-delay:${delay.toFixed(2)}s"`}/>`;
 const icon = (slug, x, y, size, fill) => {
