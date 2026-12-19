@@ -1,0 +1,161 @@
+{
+ "username": "Ankitadey02",
+ "name": "ANKITA",
+ "fullName": "Ankita Dey",
+ "role": "Generative AI Engineer | Python Backend Developer",
+ "location": "Kalyani, India",
+ "about": [
+  [
+   "building RAG systems, AI agents and LLM automation",
+   "today"
+  ],
+  [
+   "exploring LLMs for real developer workflows",
+   "this week"
+  ],
+  [
+   "became Software Engineer at Mindteck India Ltd.",
+   "Oct 2026"
+  ],
+  [
+   "shipped an AI resume analyzer and ranking system",
+   "earlier"
+  ]
+ ],
+ "stack": [
+  [
+   "Python",
+   "python"
+  ],
+  [
+   "Java",
+   "openjdk"
+  ],
+  [
+   "JavaScript",
+   "javascript"
+  ],
+  [
+   "HTML5",
+   "html5"
+  ],
+  [
+   "CSS3",
+   "css"
+  ],
+  [
+   "LangChain",
+   "langchain"
+  ],
+  [
+   "LangGraph",
+   "langgraph"
+  ],
+  [
+   "RAG",
+   null
+  ],
+  [
+   "Prompting",
+   null
+  ],
+  [
+   "FastAPI",
+   "fastapi"
+  ],
+  [
+   "Celery",
+   "celery"
+  ],
+  [
+   "Redis",
+   "redis"
+  ],
+  [
+   "MySQL",
+   "mysql"
+  ],
+  [
+   "Git",
+   "git"
+  ],
+  [
+   "GitHub",
+   "github"
+  ],
+  [
+   "Raspberry Pi",
+   "raspberrypi"
+  ]
+ ],
+ "projects": [
+  {
+   "name": "GitHub AI Assistant",
+   "repo": "Github-Automation",
+   "text": "Natural-language Git workflows with self-healing code checks.",
+   "lang": "Python",
+   "tags": [
+    "FastAPI",
+    "GitPython",
+    "LLM"
+   ]
+  },
+  {
+   "name": "AI IT Helpdesk",
+   "repo": "IT_Helpdesk",
+   "text": "RAG chatbot that answers enterprise IT support questions.",
+   "lang": "Python",
+   "tags": [
+    "FastAPI",
+    "RAG",
+    "Agents"
+   ]
+  },
+  {
+   "name": "AI Resume Analyzer",
+   "repo": "Resume_analyzer",
+   "text": "Ranks candidates with explainable, evidence-backed scores.",
+   "lang": "Python",
+   "tags": [
+    "FastAPI",
+    "React",
+    "scikit-learn"
+   ]
+  },
+  {
+   "name": "Pi Object Detection",
+   "repo": "Object-detection-using-Raspberry-pi-",
+   "text": "Real-time computer vision running on a Raspberry Pi.",
+   "lang": "Python",
+   "tags": [
+    "OpenCV",
+    "Raspberry Pi"
+   ]
+  }
+ ],
+ "links": [
+  [
+   "LinkedIn",
+   "https://linkedin.com/in/ankita-dey-998145276/",
+   null
+  ],
+  [
+   "GitHub",
+   "https://github.com/Ankitadey02",
+   "github"
+  ],
+  [
+   "Email",
+   "mailto:ankitadey1902@gmail.com",
+   "gmail"
+  ]
+ ],
+ "tagline": "Building RAG systems, AI agents, and LLM-powered automation tools.",
+ "description": [
+  "Currently working as a Software Engineer at Mindteck India Ltd., building AI/ML solutions in Python",
+  "Focused on Generative AI: RAG pipelines, LLM agents, and prompt engineering",
+  "Comfortable across the stack: FastAPI backends, Celery/Redis async pipelines, Vector Databases",
+  "B.Tech in Electronics and Communication Engineering, Academy of Technology",
+  "Always exploring new ways to make LLMs more useful in real developer and enterprise workflows"
+ ]
+}
