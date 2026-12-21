@@ -6,20 +6,29 @@
  "location": "Kalyani, India",
  "about": [
   [
-   "building RAG systems, AI agents and LLM automation",
-   "today"
+   "Now",
+   "Software Engineer",
+   "at Mindteck India Ltd., building AI/ML solutions in Python"
   ],
   [
-   "exploring LLMs for real developer workflows",
-   "this week"
+   "Focus",
+   "Generative AI",
+   "RAG pipelines, LLM agents and prompt engineering"
   ],
   [
-   "became Software Engineer at Mindteck India Ltd.",
-   "Oct 2026"
+   "Backend",
+   "Across the stack",
+   "FastAPI backends, Celery/Redis async pipelines, vector databases"
   ],
   [
-   "shipped an AI resume analyzer and ranking system",
-   "earlier"
+   "Studied",
+   "B.Tech ECE",
+   "Electronics and Communication Engineering, Academy of Technology"
+  ],
+  [
+   "Always",
+   "Exploring",
+   "new ways to make LLMs more useful in real enterprise workflows"
   ]
  ],
  "stack": [
@@ -157,5 +166,75 @@
   "Comfortable across the stack: FastAPI backends, Celery/Redis async pipelines, Vector Databases",
   "B.Tech in Electronics and Communication Engineering, Academy of Technology",
   "Always exploring new ways to make LLMs more useful in real developer and enterprise workflows"
+ ],
+ "theme": "aurora",
+ "chips": [
+  "RAG",
+  "AI Agents",
+  "LLM Apps",
+  "FastAPI"
+ ],
+ "stackRings": [
+  [
+   "LANGUAGES & WEB",
+   [
+    "Python",
+    "Java",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+   ]
+  ],
+  [
+   "BACKEND & DATA",
+   [
+    "FastAPI",
+    "Celery",
+    "Redis",
+    "MySQL"
+   ]
+  ],
+  [
+   "GENERATIVE AI & TOOLS",
+   [
+    "LangChain",
+    "LangGraph",
+    "RAG",
+    "Prompting",
+    "Git",
+    "GitHub",
+    "Raspberry Pi"
+   ]
+  ]
+ ],
+ "building": "building RAG & AI agents",
+ "education": "B.Tech ECE · Academy of Technology · 2021–2025",
+ "work": "Software Engineer · Mindteck India Ltd.",
+ "learning": "Building RAG systems, AI agents & LLM automation",
+ "viewsBadge": false,
+ "roles": [
+  "Generative AI Engineer",
+  "Python Backend Developer",
+  "Software Engineer @ Mindteck"
+ ],
+ "keywords": [
+  "RAG",
+  "AI AGENTS",
+  "LLM APPS",
+  "FASTAPI",
+  "CELERY",
+  "REDIS",
+  "LANGCHAIN",
+  "LANGGRAPH"
+ ],
+ "certs": [
+  [
+   "Wipro TalentNext",
+   "Java Full Stack Certification"
+  ],
+  [
+   "Salesforce",
+   "Developer Virtual Internship"
+  ]
  ]
 }
