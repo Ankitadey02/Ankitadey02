@@ -63,7 +63,7 @@ await card('header', 1280, 560, (an, add) => {
   o += av ? `<polygon points="${hex(R + 4)}" fill="${PN}"/><image href="data:image/jpeg;base64,${av}" x="${cx - R}" y="${cy - R}" width="${R * 2}" height="${R * 2}" preserveAspectRatio="xMidYMid slice" clip-path="url(#hx)"/>` : `<polygon points="${hex(R)}" fill="${PN}"/>${H(cx, cy + 36, 'AD', CY, 100, 'text-anchor="middle"')}`;
   o += `<polygon points="${hex(R + 4)}" fill="none" stroke="url(#gn)" stroke-width="5" stroke-linejoin="round"/>`;
   [['RAG', -175, -140, CY], ['Agents', 105, -175, VI], ['LLMs', -200, 120, LI], ['FastAPI', 100, 150, CO]].forEach(([t, dx, dy, col], i) => { const w = t.length * 9.6 + 28; o += `<g style="animation:dt ${3 + i * .6}s ease-in-out ${-i}s infinite"><rect x="${cx + dx}" y="${cy + dy}" width="${w}" height="32" rx="16" fill="${INK}" stroke="${col}" stroke-width="1.5"/>${T(cx + dx + w / 2, cy + dy + 21, t, col, 15, 'text-anchor="middle"')}</g>`; });
-  o += T(560, 110, '// hello, world', CY, 20) + `<g ${an(4, 12, 'opacity:0;transform:translateY(20px)', 'opacity:1;transform:none')}>${H(560, 212, c.fullName, 'url(#gn)', 104)}</g>`;
+  o += `<g ${an(4, 12, 'opacity:0;transform:translateY(20px)', 'opacity:1;transform:none')}>${H(560, 212, c.fullName, '#FFFFFF', 104)}</g>`;
   c.roles.forEach((r, i) => { o += `<g style="animation:q${i} 12s infinite">${T(560, 268, r, TX, 32)}</g>`; });
   add(`@keyframes q0{0%,28%{opacity:1}33%,95%{opacity:0}100%{opacity:1}}@keyframes q1{0%,28%{opacity:0}33%,61%{opacity:1}66%,100%{opacity:0}}@keyframes q2{0%,61%{opacity:0}66%,95%{opacity:1}100%{opacity:0}}`);
   const ks = c.keywords.join('  ·  ') + '  ·  ', uw = ks.length * 9.6; add(`@keyframes tk{to{transform:translateX(-${uw.toFixed(0)}px)}}`);
@@ -113,13 +113,13 @@ await card('langs', 630, 470, an => {
 /* 6 CONTRIBUTION GRAPH (GitHub style) */
 await card('heatmap', 1280, 450, an => {
   const x0 = 110, y0 = 140, pitch = 20, off = new Date(days[0][0]).getUTCDay(), max = Math.max(1, ...days.map(x => x[1]));
-  const LV = ['#151B2E', '#164E63', '#0E7490', CY, '#A5F3FC'];
+  const LV = ['#1A1708', '#7A6310', '#C9A20D', '#FFD60A', '#FFF3A8'];
   let o = title('Contribution Graph', `${d.total} contributions in the last year`);
   o += T(1000, 58, 'Less', SB, 13, 'text-anchor="end"') + LV.map((cc, i) => `<rect x="${1012 + i * 22}" y="45" width="16" height="16" rx="4" fill="${cc}"/>`).join('') + T(1134, 58, 'More', SB, 13);
   let lastM = -1; days.forEach(([dt], i) => { const m = +dt.slice(5, 7), k = i + off; if (m !== lastM) { if (k % 7 < 4) o += T(x0 + Math.floor(k / 7) * pitch, y0 - 14, fmtD(dt, { month: 'short' }), SB, 13); lastM = m; } });
   ['Mon', 'Wed', 'Fri'].forEach((t, i) => { o += T(x0 - 16, y0 + (1 + i * 2) * pitch + 13, t, SB, 13, 'text-anchor="end"'); });
   const cols = {};
-  days.forEach(([, v], i) => { const k = i + off, w = Math.floor(k / 7), x = x0 + w * pitch, y = y0 + (k % 7) * pitch; if (!v) o += `<rect x="${x}" y="${y}" width="16" height="16" rx="4" fill="${LV[0]}"/>`; else (cols[w] ??= []).push(`<rect x="${x}" y="${y}" width="16" height="16" rx="4" fill="${LV[Math.min(4, Math.ceil(v / max * 4))]}"/>`); });
+  days.forEach(([, v], i) => { const k = i + off, w = Math.floor(k / 7), x = x0 + w * pitch, y = y0 + (k % 7) * pitch; if (!v) o += `<rect x="${x}" y="${y}" width="16" height="16" rx="4" fill="${LV[0]}"/>`; else (cols[w] ??= []).push(`<rect x="${x}" y="${y}" width="16" height="16" rx="4" fill="${LV[Math.max(2, Math.min(4, Math.ceil(v / max * 4)))]}"/>`); });
   Object.entries(cols).forEach(([w, cells]) => { o += `<g ${an(3 + w * 1.3, 8 + w * 1.3, 'opacity:0;transform:translateY(-16px)', 'opacity:1;transform:none', 'ease-out')}>${cells.join('')}</g>`; });
   const bi = days.reduce((b, x, i) => x[1] > days[b][1] ? i : b, 0), act = days.filter(x => x[1]).length;
   [['current streak', `${run.length} ${run.length === 1 ? 'day' : 'days'}`, range(run), CY], ['longest streak', `${best.length} ${best.length === 1 ? 'day' : 'days'}`, range(best), VI], ['best day', `${days[bi][1]}`, fmtD(days[bi][0]), LI], ['active days', `${act}`, `of ${days.length}`, CO]].forEach(([l, v, sub, col], i) => { const x = 36 + i * 306; o += `<g ${pop(an, 50 + i * 5)}><rect x="${x}" y="318" width="290" height="104" rx="18" fill="${PN}" stroke="${col}" stroke-opacity=".5"/>${T(x + 20, 346, l.toUpperCase(), SB, 12)}${H(x + 20, 390, v, col, 40)}${T(x + 20, 410, sub, SB, 13)}</g>`; });
