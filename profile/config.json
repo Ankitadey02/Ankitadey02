@@ -168,6 +168,8 @@
   "Always exploring new ways to make LLMs more useful in real developer and enterprise workflows"
  ],
  "theme": "aurora",
+ "nameColors": ["#FFFFFF"],
+ "graphColor": "#FFD60A",
  "chips": [
   "RAG",
   "AI Agents",
